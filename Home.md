@@ -93,7 +93,7 @@ Good reference document: source/install/requirements/requirements.rst
   pip install -r requirements.txt
 ```
 
-**Code-block**
+**Code-block Bash**
 
 ```rst
 
