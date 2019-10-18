@@ -68,4 +68,17 @@
 
 ```
 
+**Enum**
+
+![dotl](https://user-images.githubusercontent.com/8138537/67117087-193f6a00-f1e2-11e9-929a-13f176ee426d.JPG)
+
+```rst
+
+* Windows: Python 3 (>=3.5)
+
+* Linux / Mac OS X: Python 3 (>=3.5) or Python 2 (>= 2.7)
+
+```
+
+Good reference document: source/install/requirements/requirements.rst
 
