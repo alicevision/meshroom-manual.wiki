@@ -82,3 +82,31 @@
 
 Good reference document: source/install/requirements/requirements.rst
 
+**Code**
+
+```rst
+
+.. code::
+
+  git clone --recursive git://github.com/alicevision/meshroom
+  cd meshroom
+  pip install -r requirements.txt
+```
+
+**Code-block**
+
+```rst
+
+.. code-block:: bash
+
+  pip install -r requirements.txt -r dev_requirements.txt
+```
+
+**Var**
+
+```rst
+``ALICEVISION_INSTALL``
+```
+
+Good reference document: source/install/download/download.rst
+
