@@ -110,3 +110,30 @@ Good reference document: source/install/requirements/requirements.rst
 
 Good reference document: source/install/download/download.rst
 
+
+----
+
+
+Bibtex
+
+In the text insert
+
+:cite:`Kneip2011`
+
+in
+
+source/refs.bib
+
+instert the reference in bibtex format:
+
+@inproceedings{Kneip2011,
+author = {Kneip, Laurent and Scaramuzza, Davide and Siegwart, Roland},
+year = {2011},
+month = {06},
+pages = {2969-2976},
+title = {A novel parametrization of the perspective-three-point problem for a direct computation of absolute camera position and orientation},
+booktitle = {CVPR, IEEE Computer Society Conference on Computer Vision and Pattern Recognition. IEEE Computer Society Conference on Computer Vision and Pattern Recognition},
+journal = {Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition},
+doi = {10.1109/CVPR.2011.5995464}
+}
+
