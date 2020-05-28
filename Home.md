@@ -124,10 +124,13 @@ In the text insert
 
 in
 
+```
 source/refs.bib
+```
 
 instert the reference in bibtex format:
 
+```
 @inproceedings{Kneip2011,
 author = {Kneip, Laurent and Scaramuzza, Davide and Siegwart, Roland},
 year = {2011},
@@ -138,4 +141,4 @@ booktitle = {CVPR, IEEE Computer Society Conference on Computer Vision and Patte
 journal = {Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition},
 doi = {10.1109/CVPR.2011.5995464}
 }
-
+```
