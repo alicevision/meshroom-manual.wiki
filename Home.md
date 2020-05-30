@@ -114,7 +114,7 @@ Good reference document: source/install/download/download.rst
 ----
 
 
-Bibtex
+**Bibtex**
 
 In the text insert
 
@@ -142,3 +142,19 @@ journal = {Proceedings of the IEEE Computer Society Conference on Computer Visio
 doi = {10.1109/CVPR.2011.5995464}
 }
 ```
+
+**Glossary**
+
+add in entry in
+
+glossary/glossary.rst
+
+https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html?highlight=glossary#directive-glossary
+
+The following role creates a cross-reference to a term in a glossary:
+
+```:term:```
+
+Reference to a term in a glossary. A glossary is created using the glossary directive containing a definition list with terms and definitions. It does not have to be in the same file as the term markup, for example the Python docs have one global glossary in the glossary.rst file.
+
+https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#role-term
